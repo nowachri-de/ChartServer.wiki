@@ -3,6 +3,4 @@ ChartServer is an "as small as possible web server" in order to serve html pages
 
 For instructions on how to use ChartServer see the Wikis Quickstart section.
 ## Motivation to write ChartServer
-I started to deel with Deep Learning (or however you call it) and needed something to visualize data. If found the chart tools comming with many Java frameworks not beeing what I wanted.
-
- 
+I started to deal with Deep Learning (or however you call it) and needed something to visualize data. If found the chart tools comming with many Java frameworks not beeing what I wanted, so I wrote ChartServer. I know, not a very fancy name but at least it describes what it does.
